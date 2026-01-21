@@ -1,0 +1,18 @@
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Crime</th>
+        <th>Sentence</th>
+    </tr>
+    {% for inmate in inmates %}
+    <tr>
+        <td>{{ inmate[0] }}</td>
+        <td>{{ inmate[1] }}</td>
+        <td>{{ inmate[2] }}</td>
+        <td>{{ inmate[3] }}</td>
+        <td>{{ inmate[4] }}</td>
+    </tr>
+    {% endfor %}
+</table>

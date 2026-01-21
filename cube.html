@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+	<title>cube and square</title>
+<style>
+	table{
+	width:50%;
+	border-collapse:collapse;
+	margin:20px auto;
+	border:1px solid #444;
+	text-align:center;
+	font-family:arial,sans-serif;
+	}
+	th,td{
+	border:1px solid #444;
+	padding:10px;
+	}
+	th{
+	background-color:#f2f2f2;
+	}
+	caption{
+	font-size:1.5em;
+	margin-bottom:10px;
+	}
+</style>
+</head>
+<body>
+	<div id="output"></div>
+	<script>
+	let tableHTML="<table>";
+	tableHTML+="<caption>squares and cubes from 0 to 10</caption>";
+	tableHTML+="<tr><th>number</th><th>square</th><th>cube</th></tr>";
+
+
+	for(let i=0;i<=10;i++)
+	{
+	let square=i*i;
+	let cube=i*i*i;
+	tableHTML+=`<tr><td>${i}</td><td>${square}</td><td>${cube}</td></tr>`;
+	}
+	tableHTML+="</table>";
+	
+	document.getElementById("output").innerHTML=tableHTML;
+	</script>
+</body>
+</html>

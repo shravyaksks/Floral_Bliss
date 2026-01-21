@@ -1,0 +1,50 @@
+<!doctype html>
+<html>  
+<head>
+	<title>floral bliss</title>
+	<link rel="stylesheet" href="style.css">
+	<style>
+		button{
+			background-color: white;
+			color: blue;
+			border-radius: 5px;
+			}
+	</style>
+</head>
+<body align="center" background="Background,.PNG" width="100%" height="100%">
+	<h1>Floral Bliss</h1>
+	<h2>Where Love Blossoms...</h2>
+	<img src="logo.JPEG" alt="company logo" width="150" height="150">
+<br>
+<div class="a">
+	NAME:<input type="text" id="name" required><br><br>
+	Phone no:<input type="number" id="phone" required><br><br>
+	<lable for="state">state:</lable>
+	<select id="state" name="state">
+		<option value="karnataka">karnataka</option>
+		<option value="kerala">kerala</option>
+		<option value="mumbai">mumbai</option>
+		<option value="delhi">delhi</option>
+		<option value="maharastra">maharastra</option>
+	</select><br><br>
+	Address:<input type="text" id="address" required ><br><br>
+	Pin:<input type="number" id="pin" required ><br><br>
+	Quantity:<input type="number" id="quant" required><br><br>
+	
+	<button onclick="submit()">submit</button>
+	<a href="floralBilss.html"><button>Back</button></a>
+	<script>
+			function submit()
+			{	
+				let name=document.getElementById("name").value;
+				let address=document.getElementById("address").value;
+				let phone=document.getElementById("phone").value;
+				let pin=document.getElementById("pin").value;
+				let quantity=document.getElementById("quant").value;
+				alert("your order has successfully,delivered at 3 hours");	
+			}
+	</script>
+</div>
+</table>
+</body>
+</html>
